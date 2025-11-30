@@ -1,0 +1,5 @@
+{
+  "name": "PakBills",
+  "description": "A comprehensive utility bill checker for Pakistan allowing users to view and download PDF bills for Electricity, Gas, Water, and Internet services.",
+  "requestFramePermissions": []
+}
